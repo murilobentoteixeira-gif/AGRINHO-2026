@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Emissões de Carbono na Agricultura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Simulador de Emissões de Carbono na Agricultura</h1>
+        <h2>Calcule e entenda o impacto ambiental das práticas agrícolas no futuro sustentável.</h2>
+    </header>
+
+    <!-- Página Inicial (Home) -->
+    <section class="intro">
+        <p>Este simulador tem como objetivo calcular as emissões de CO₂ geradas por diferentes práticas agrícolas. Saiba como adotar práticas mais sustentáveis e contribuir para um futuro mais verde.</p>
+        <img src="imagens/fazenda-sustentavel.jpg" alt="Fazenda sustentável">
+        <a href="#simulador" class="btn">Iniciar Simulação</a>
+    </section>
+
+    <!-- Formulário de Inserção de Dados -->
+    <section class="formulario" id="simulador">
+        <h3>Insira os dados da sua plantação para calcular as emissões de carbono</h3>
+        <form action="#resultado" method="GET">
+            <label for="cultivo">Tipo de Cultivo:</label>
+            <select name="cultivo" id="cultivo">
+                <option value="soja">Soja</option>
+                <option value="milho">Milho</option>
+                <option value="arroz">Arroz</option>
+            </select>
+            
+            <label for="area">Área Cultivada (hectares):</label>
+            <input type="number" name="area" id="area" required>
+
+            <label for="fertilizante">Tipo de Fertilizante:</label>
+            <select name="fertilizante" id="fertilizante">
+                <option value="quimico">Químico</option>
+                <option value="organico">Orgânico</option>
+            </select>
+
+            <label for="maquinas">Uso de Máquinas Agrícolas (em horas por dia):</label>
+            <input type="number" name="maquinas" id="maquinas" required>
+
+            <button type="submit" class="btn">Calcular Emissões</button>
+        </form>
+        <img src="imagens/maquinas-agricolas.jpg" alt="Máquinas agrícolas">
+    </section>
+
+    <!-- Resultados do Simulador -->
+    <section class="resultados" id="resultado">
+        <h3>Resultado das Emissões de Carbono</h3>
+        <p>A quantidade estimada de CO₂ emitida pela sua plantação é de <strong>12 toneladas de CO₂</strong>.</p>
+        
+        <div class="grafico">
+            <img src="imagens/grafico-emissoes.png" alt="Gráfico de Emissões">
+        </div>
+        
+        <h4>Práticas Sustentáveis para Reduzir Emissões:</h4>
+        <ul>
+            <li>Adote o uso de fertilizantes orgânicos.</li>
+            <li>Reduza o uso de máquinas pesadas e utilize técnicas de agricultura de precisão.</li>
+            <li>Adote práticas de cultivo rotacionado para preservar o solo.</li>
+        </ul>
+        <img src="imagens/praticas-sustentaveis.jpg" alt="Práticas sustentáveis na agricultura">
+    </section>
+
+</body>
+</html>
